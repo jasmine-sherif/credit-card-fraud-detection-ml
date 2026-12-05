@@ -1,0 +1,5 @@
+# Dataset - download from https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud (too large for GitHub)
+creditcard.csv
+
+# Trained model - created by running the notebook
+fraud_model.pkl
